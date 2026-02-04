@@ -4,138 +4,327 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Facebook</title>
+<link rel="icon" type="image/x-icon" href="assets/logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></head>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-</head>
 <body>
-<header class="fb-header">
-  <!-- LEFT -->
-  <div class="left">
-    <img src="assets/logo.png" class="logo" alt="Facebook">
-    <div class="search-box">
-      <i class="fas fa-search"></i>
-      <input type="text" placeholder="Search Facebook">
+
+<header>
+<div class="header-left">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" style="width:40px;">
+    
+    <div class="search-container">
+        <i class="fa-solid fa-magnifying-glass" style="color:#65676b;"></i>
+        <input type="text" placeholder="Search Facebook">
     </div>
+
+    <div class="mobile-search-btn">
+        <i class="fa-solid fa-magnifying-glass" style="color:#050505;"></i>
+    </div>
+</div>
+
+<div class="header-center">
+    <div class="nav-tab active">
+  <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M9.464 1.286C10.294.803 11.092.5 12 .5c.908 0 1.707.303 2.537.786.795.462 1.7 1.142 2.815 1.977l2.232 1.675c1.391 1.042 2.359 1.766 2.888 2.826.53 1.059.53 2.268.528 4.006v4.3c0 1.355 0 2.471-.119 3.355-.124.928-.396 1.747-1.052 2.403-.657.657-1.476.928-2.404 1.053-.884.119-2 .119-3.354.119H7.93c-1.354 0-2.471 0-3.355-.119-.928-.125-1.747-.396-2.403-1.053-.656-.656-.928-1.475-1.053-2.403C1 18.541 1 17.425 1 16.07v-4.3c0-1.738-.002-2.947.528-4.006.53-1.06 1.497-1.784 2.888-2.826L6.65 3.263c1.114-.835 2.02-1.515 2.815-1.977zM10.5 13A1.5 1.5 0 0 0 9 14.5V21h6v-6.5a1.5 1.5 0 0 0-1.5-1.5h-3z"/>
+  </svg>
+</div>
+
+
+      <div class="nav-tab">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12.496 5a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm4-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-9 2.5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-2 4a2 2 0 1 1 4 0 2 2 0 0 1-4 0zM5.5 15a5 5 0 0 0-5 5 3 3 0 0 0 3 3h8.006a3 3 0 0 0 3-3 5 5 0 0 0-5-5H5.5zm-3 5a3 3 0 0 1 3-3h4.006a3 3 0 0 1 3 3 1 1 0 0 1-1 1H3.5a1 1 0 0 1-1-1zm12-9.5a5.04 5.04 0 0 0-.37.014 1 1 0 0 0 .146 1.994c.074-.005.149-.008.224-.008h4.006a3 3 0 0 1 3 3 1 1 0 0 1-1 1h-3.398a1 1 0 1 0 0 2h3.398a3 3 0 0 0 3-3 5 5 0 0 0-5-5H14.5z"></path>
+    </svg>
+</div>
+  <div class="nav-tab">
+    <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M.5 12c0 6.351 5.149 11.5 11.5 11.5S23.5 18.351 23.5 12 18.351.5 12 .5.5 5.649.5 12zm2 0c0-.682.072-1.348.209-1.99a2 2 0 0 1 0 3.98A9.539 9.539 0 0 1 2.5 12zm.84-3.912A9.502 9.502 0 0 1 12 2.5a9.502 9.502 0 0 1 8.66 5.588 4.001 4.001 0 0 0 0 7.824 9.514 9.514 0 0 1-1.755 2.613A5.002 5.002 0 0 0 14 14.5h-4a5.002 5.002 0 0 0-4.905 4.025 9.515 9.515 0 0 1-1.755-2.613 4.001 4.001 0 0 0 0-7.824zM12 5a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-2 4a2 2 0 1 0 4 0 2 2 0 0 0-4 0zm11.291 1.01a9.538 9.538 0 0 1 0 3.98 2 2 0 0 1 0-3.98zM16.99 20.087A9.455 9.455 0 0 1 12 21.5c-1.83 0-3.54-.517-4.99-1.414a1.004 1.004 0 0 1-.01-.148V19.5a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v.438a1 1 0 0 1-.01.148z"></path>
+    </svg>
+</div>
+    <!-- <div class="nav-tab"><i class="fa-solid fa-tv"></i></div> -->
+    
+</div>
+
+<div class="header-right">
+    <a href="#" class="find-friends-btn">Find friends</a>
+   <div class="btn-round">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" class="x14rh7hd x1lliihq x1tzjh5l x1k90msu x2h7rmj x1qfuztq" style="--x-color: var(--primary-icon)">
+    <path d="M18.5 1A1.5 1.5 0 0 0 17 2.5v3A1.5 1.5 0 0 0 18.5 7h3A1.5 1.5 0 0 0 23 5.5v-3A1.5 1.5 0 0 0 21.5 1h-3zm0 8a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h3a1.5 1.5 0 0 0 1.5-1.5v-3A1.5 1.5 0 0 0 21.5 9h-3zm-16 8A1.5 1.5 0 0 0 1 18.5v3A1.5 1.5 0 0 0 2.5 23h3A1.5 1.5 0 0 0 7 21.5v-3A1.5 1.5 0 0 0 5.5 17h-3zm8 0A1.5 1.5 0 0 0 9 18.5v3a1.5 1.5 0 0 0 1.5 1.5h3a1.5 1.5 0 0 0 1.5-1.5v-3a1.5 1.5 0 0 0-1.5-1.5h-3zm8 0a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 1.5 1.5h3a1.5 1.5 0 0 0 1.5-1.5v-3a1.5 1.5 0 0 0-1.5-1.5h-3zm-16-8A1.5 1.5 0 0 0 1 10.5v3A1.5 1.5 0 0 0 2.5 15h3A1.5 1.5 0 0 0 7 13.5v-3A1.5 1.5 0 0 0 5.5 9h-3zm0-8A1.5 1.5 0 0 0 1 2.5v3A1.5 1.5 0 0 0 2.5 7h3A1.5 1.5 0 0 0 7 5.5v-3A1.5 1.5 0 0 0 5.5 1h-3zm8 0A1.5 1.5 0 0 0 9 2.5v3A1.5 1.5 0 0 0 10.5 7h3A1.5 1.5 0 0 0 15 5.5v-3A1.5 1.5 0 0 0 13.5 1h-3zm0 8A1.5 1.5 0 0 0 9 10.5v3a1.5 1.5 0 0 0 1.5 1.5h3a1.5 1.5 0 0 0 1.5-1.5v-3A1.5 1.5 0 0 0 13.5 9h-3z"></path>
+  </svg>
+</div>
+
+    <div class="btn-round"><i class="fa-brands fa-facebook-messenger"></i></div>
+    <div class="btn-round"><i class="fa-solid fa-bell"></i></div>
+    <div class="avatar-wrapper">
+  <div class="avatar-wrapper">
+  <img src="assets/dp2.png" alt="Profile Picture" class="avatar">
+
+  <span class="red-dot"></span>
+
+  <div class="arrow-container">
+    <svg viewBox="0 0 16 16" fill="currentColor" class="down-arrow">
+      <g transform="translate(-448 -544)">
+        <path d="M452.707 549.293a1 1 0 0 0-1.414 1.414l4 4a1 1 0 0 0 1.414 0l4-4a1 1 0 0 0-1.414-1.414L456 552.586l-3.293-3.293z"></path>
+      </g>
+    </svg>
   </div>
-  <!-- MIDDLE -->
-  <div class="middle">
-    <i class="fas fa-house active"></i>
-    <i class="fas fa-user-friends"></i>
-    <i class="fas fa-users"></i>
-  </div>
-  <!-- RIGHT -->
-  <div class="right">
-    <button class="find-btn">Find friends</button>
-    <i class="fas fa-th"></i>
-    <i class="fab fa-facebook-messenger"></i>
-    <i class="fas fa-bell"></i>
-    <img src="assets/dp.png" class="profile">
-  </div>
+</div>
+
+
+</div>
 </header>
 
-<main>
-  <!-- LEFT CONTAINER -->
-  <div class="left-container">
-    <div class="icon-flex">
-      <img class="icon" src="./assets/dp.png" />
-      <p class="text">Muhammad Azlan Siddiqui</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/find.png" />
-      <p class="text">Find Friends</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/clock.png" />
-      <p class="text">Memories</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/saved.png" />
-      <p class="text">Saved</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/people.png" />
-      <p class="text">Groups</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/video.png" />
-      <p class="text">Video</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/marketplace.png" />
-      <p class="text">Market Place</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/feeds.png" />
-      <p class="text">Feeds</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/events.png" />
-      <p class="text">Events</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="./assets/ads.png" />
-      <p class="text">Ads Manager</p>
-    </div>
-    <div class="icon-flex">
-      <img class="icon" src="assets/see-more.png" />
-      <p class="text">See more</p>
-    </div>
+<div class="wrapper">
 
-    <div class="copyright-div">
-      <p class="text-2">Your Shortcuts</p>
+<aside class="sidebar-left">
+    <div class="menu-item"><img src="assets/dp.png" class="profile-img"><span>Muhammad Azlan Siddiqui</span></div>
+    <div class="menu-item"><img src="assets/meta.png"><span>Meta AI</span></div>
+    <div class="menu-item"><img src="assets/find.png"><span>Friends</span></div>
+    <div class="menu-item"><img src="assets/clock.png"><span>Memories</span></div>
+    <div class="menu-item"><img src="assets/saved.png"><span>Saved</span></div>
+    <div class="menu-item"><img src="assets/people.png"><span>Groups</span></div>
+    <div class="menu-item"><img src="assets/video.png"><span>Video</span></div>
+    <div class="menu-item"><img src="assets/marketplace.png"><span>Marketplace</span></div>
+    <div class="menu-item"><img src="assets/feeds.png"><span>Feeds</span></div>
+    <div class="menu-item"><img src="assets/events.png"><span>Events</span></div>
+    <div class="menu-item"><img src="assets/ads.png"><span>Ads Manager</span></div>
+    <div class="menu-item">
+        <div class="circle-icon-sm"><i class="fa-solid fa-chevron-down"></i></div>
+        <span>See more</span>
     </div>
-  </div>
+  <div style="padding: 16px 16px; font-size: 13px; color: #65676b; line-height: 1.6;">
+    Privacy · Terms · Advertising · Ad choices <i class="fa-solid fa-play" style="font-size: 10px; opacity: 0.6;"></i> · Cookies · More · Meta © 2026
+</div>
+</aside>
 
-  <!-- MIDDLE CONTAINER -->
-  <div class="middle-container">
-    <div class="story-flex">
-      <div class="story">
-        <p class="story-text">Avengers Story</p>
-      </div>
-      <div class="story">
-        <p class="story-text">Avengers Story</p>
-      </div>
-      <div class="story">
-        <p class="story-text">Avengers Story</p>
-      </div>
-    </div>
-
-    <div class="post-box">
-      <div class="post-icon-flex">
-        <img class="icon" src="https://m.media-amazon.com/images/I/71JpPdKSEAL._AC_UY1100_.jpg" />
-        <input placeholder="What's on your mind, Avi?" class="input-text" />
-      </div>
-      <div class="bottom-container">
-        <div class="icon-flex2">
-          <img class="icon2" src="./assets/video-icon.png" />
-          <p class="text2">Live video</p>
+<main class="feed">
+    <div style="background: white; border-radius: 8px; padding: 12px 16px; display: flex; align-items: center; gap: 8px; width: 100%; max-width: 590px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); font-family: 'Segoe UI', Helvetica, Arial, sans-serif;">
+        <div style="width: 40px; height: 40px; background: #e4e6eb; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden;">
+            <i class="fa-solid fa-user" style="color: #65676b; font-size: 20px; margin-top: 8px;"></i>
         </div>
-        <div class="icon-flex2">
-          <img class="icon2" src="./assets/photos-icon.png" />
-          <p class="text2">Photo/Video</p>
+        <div style="flex: 1; background-color: #f0f2f5; border-radius: 20px; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; cursor: pointer;" onmouseover="this.style.backgroundColor='#e4e6eb'" onmouseout="this.style.backgroundColor='#f0f2f5'">
+            <span style="color: #65676b; font-size: 15px; margin-left: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                What's on your mind, Muhammad Azlan?
+            </span>
+            <div style="display: flex; align-items: center; gap: 12px; padding-right: 4px; flex-shrink: 0;">
+                <i class="fa-solid fa-video" style="color: #f02849; font-size: 18px;"></i>
+                <i class="fa-solid fa-images" style="color: #45bd62; font-size: 18px;"></i>
+                <i class="fa-regular fa-face-smile" style="color: #f7b928; font-size: 18px;"></i>
+            </div>
         </div>
-        <div class="icon-flex2">
-          <img class="icon2" src="./assets/reaction-icon.png" />
-          <p class="text2">Feeling/Activity</p>
+    </div>
+    <br>
+
+    <div style="background: white; border-radius: 8px; width: 100%; max-width: 590px; margin-bottom: 16px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); cursor: pointer;" onmouseover="this.style.backgroundColor='#f2f2f2'" onmouseout="this.style.backgroundColor='white'">
+        <div style="width: 36px; height: 36px; background-color: #e7f3ff; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+            <i class="fa-solid fa-plus" style="color: #0866ff; font-size: 18px;"></i>
         </div>
-      </div>
+        <div style="display: flex; flex-direction: column;">
+            <span style="font-weight: 600; font-size: 15px; color: #050505;">Create story</span>
+            <span style="font-size: 13px; color: #65676b;">Share a photo or write something.</span>
+        </div>
     </div>
-  </div>
-
-  <!-- RIGHT CONTAINER -->
-  <div class="right-container">
-    <div class="text-flex">
-      <p class="text-2">Group Chats</p>
-      <i data-feather="more-horizontal"></i>
+    <div class="card" style="padding: 12px 0;">
+    <div style="padding: 0 16px 12px; display: flex; justify-content: space-between; align-items: center;">
+        <span style="font-weight: 600; color: #65676b; font-size: 15px;">People you may know</span>
+        <i class="fa-solid fa-ellipsis" style="color: #65676b; cursor: pointer;"></i>
     </div>
 
-    <div class="icon-flex">
-      <img class="icon" src="assets/create-icon.png" />
-      <p class="text">Create group chat</p>
+    <div style="display: flex; gap: 8px; overflow-x: auto; padding: 0 16px; scrollbar-width: none;" class="reels-container">
+        
+        <div style="width: 160px; border: 1px solid #ced0d4; border-radius: 8px; flex-shrink: 0; overflow: hidden; background: white;">
+            <img src="assets/friend1.jfif" style="width: 160px; height: 160px; object-fit: cover;">
+            <div style="padding: 12px 8px;">
+                <p style="font-weight: 600; font-size: 14px; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Wang Ling</p>
+                <button style="width: 100%; background: #e7f3ff; color: #0866ff; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-bottom: 4px;">
+                    <i class="fa-solid fa-user-plus"></i> Add Friend
+                </button>
+                <button style="width: 100%; background: #e4e6eb; color: #050505; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer;">Remove</button>
+            </div>
+        </div>
+
+        <div style="width: 160px; border: 1px solid #ced0d4; border-radius: 8px; flex-shrink: 0; overflow: hidden; background: white;">
+            <img src="assets/friend2.jfif" style="width: 160px; height: 160px; object-fit: cover;">
+            <div style="padding: 12px 8px;">
+                <p style="font-weight: 600; font-size: 14px; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Cid Kagenou</p>
+                <button style="width: 100%; background: #e7f3ff; color: #0866ff; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-bottom: 4px;">
+                    <i class="fa-solid fa-user-plus"></i> Add Friend
+                </button>
+                <button style="width: 100%; background: #e4e6eb; color: #050505; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer;">Remove</button>
+            </div>
+        </div>
+
+        <div style="width: 160px; border: 1px solid #ced0d4; border-radius: 8px; flex-shrink: 0; overflow: hidden; background: white;">
+            <img src="assets/freind3.jfif" style="width: 160px; height: 160px; object-fit: cover;">
+            <div style="padding: 12px 8px;">
+                <p style="font-weight: 600; font-size: 14px; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Anos Voldigod</p>
+                <button style="width: 100%; background: #e7f3ff; color: #0866ff; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-bottom: 4px;">
+                    <i class="fa-solid fa-user-plus"></i> Add Friend
+                </button>
+                <button style="width: 100%; background: #e4e6eb; color: #050505; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer;">Remove</button>
+            </div>
+        </div>
+
+        
+        <div style="width: 160px; border: 1px solid #ced0d4; border-radius: 8px; flex-shrink: 0; overflow: hidden; background: white;">
+            <img src="assets/freind4.jfif" style="width: 160px; height: 160px; object-fit: cover;">
+            <div style="padding: 12px 8px;">
+                <p style="font-weight: 600; font-size: 14px; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Subaru Natsuki</p>
+                <button style="width: 100%; background: #e7f3ff; color: #0866ff; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-bottom: 4px;">
+                    <i class="fa-solid fa-user-plus"></i> Add Friend
+                </button>
+                <button style="width: 100%; background: #e4e6eb; color: #050505; border: none; padding: 6px; border-radius: 6px; font-weight: 600; cursor: pointer;">Remove</button>
+            </div>
+        </div>
     </div>
     
-  </div>
+    <div style="padding: 12px 16px 0; border-top: 1px solid #e4e6eb; margin-top: 12px; text-align: center;">
+        <span style="color: #0866
+        
+        ff; font-weight: 600; font-size: 15px; cursor: pointer;">See all</span>
+    </div>
+</div>
+
+    <div class="card">
+        <div style="padding:12px 16px;display:flex;align-items:center;gap:10px;">
+            <img src="posts/post-2-pfp.jpg" style="width:40px;height:40px;border-radius:50%;">
+            <div style="flex:1;">
+                <div style="font-weight:600;">Deen · <span style="color:var(--fb-blue);cursor:pointer;">Follow</span></div>
+                <div style="font-size:12px;color:var(--text-sub);">12h · 🌍</div>
+            </div>
+            <i class="fa-solid fa-ellipsis" style="cursor:pointer;"></i>
+        </div>
+        <div style="padding:0 16px 12px;">Insha'Allah . . .</div>
+        <img src="posts/post-2.jpg" style="width:100%;display:block;">
+        <div style="padding:10px 16px;display:flex;justify-content:space-between;color:var(--text-sub);font-size:14px;">
+            <div>❤️ 👍 😢 4K</div>
+            <div>101 comments · 349 shares</div>
+        </div>
+        <div style="display:flex;border-top:1px solid #e4e6eb;">
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-regular fa-thumbs-up"></i> Like</div>
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-regular fa-comment"></i> Comment</div>
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-solid fa-share"></i> Share</div>
+        </div>
+    </div>
+
+    <div class="card reels-card">
+        <div class="reels-header">
+            <div><i class="fa-solid fa-clapperboard"></i> Reels</div>
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+        <div style="position:relative;">
+            <div class="reels-container">
+                <div class="reel"><img src="assets/reel1.jpg"><div class="reel-title">Watch Sports</div></div>
+                <div class="reel"><img src="assets/reel2.jpg"><div class="reel-title">Trending News</div></div>
+                <div class="reel"><img src="assets/reel3.jpg"><div class="reel-title">Street Vlog</div></div>
+                <div class="reel"><img src="assets/reel4.jpg"><div class="reel-title">Fashion Clip</div></div>
+            </div>
+            <div class="reel-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div style="padding:12px 16px;display:flex;align-items:center;gap:10px;">
+            <img src="posts/post-3-pfp.png" style="width:40px;height:40px;border-radius:50%;">
+            <div style="flex:1;">
+                <div style="font-weight:600;">Pakistan Cricket Team <i class="fa-solid fa-circle-check" style="color:#0866ff;font-size:12px;"></i> · <span style="color:var(--fb-blue);cursor:pointer;">Follow</span></div>
+                <div style="font-size:12px;color:var(--text-sub);">29 January at 20:05 · 🌍</div>
+            </div>
+            <i class="fa-solid fa-ellipsis" style="cursor:pointer;margin-right:8px;"></i>
+            <i class="fa-solid fa-xmark" style="cursor:pointer;"></i>
+        </div>
+        <div style="padding:0 16px 12px;">Saim Ayub is the player of the match for his all-round heroics 🌟 <span style="color:var(--text-sub);cursor:pointer;">… See more</span></div>
+        <div style="display:flex;">
+            <img src="posts/post-3-p1.jpg" style="width:50%;height:350px;object-fit:cover;">
+            <img src="posts/post-3-p2.jpg" style="width:50%;height:350px;object-fit:cover;">
+        </div>
+        <div style="padding:10px 16px;display:flex;justify-content:space-between;color:var(--text-sub);font-size:14px;">
+            <div>👍 ❤️ 36K</div>
+            <div>273 comments · 169 shares</div>
+        </div>
+        <div style="display:flex;border-top:1px solid #e4e6eb;">
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-regular fa-thumbs-up"></i> Like</div>
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-regular fa-comment"></i> Comment</div>
+            <div style="flex:1;text-align:center;padding:10px;cursor:pointer;"><i class="fa-solid fa-share"></i> Share</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div style="padding:12px 16px; display:flex; align-items:center; gap:10px;">
+            <img src="posts/post-4-pfp.jpg" style="width:40px; height:40px; border-radius:50%; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-weight:600; font-size:15px;">Mehboob Ali Rind Baloch · <span style="color:#0866ff; cursor:pointer;">Follow</span></div>
+                <div style="font-size:12px; color:#65676b;">29 January at 09:50 · <i class="fa-solid fa-earth-americas"></i></div>
+            </div>
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+        <div style="padding:0 16px 4px; direction: rtl; text-align: right;">ایک تلخ حقیقت اگر کراچی والے باشعور لوگ بعض کا چشمہ اتار کر دیکھئے تو۔۔۔</div>
+        <img src="posts/post-4.jpg" style="width:100%; display:block;">
+        <div style="padding:10px 16px; display:flex; justify-content:space-between; border-bottom: 1px solid #e4e6eb; margin: 0 16px;">
+            <div>👍 ❤️ 3.1K</div>
+            <div style="color:#65676b; font-size:14px;">995 comments · 81 shares</div>
+        </div>
+        <div style="display:flex; padding:4px;">
+            <div style="flex:1; text-align:center; padding:10px; cursor:pointer;"><i class="fa-regular fa-thumbs-up"></i> Like</div>
+            <div style="flex:1; text-align:center; padding:10px; cursor:pointer;"><i class="fa-regular fa-comment"></i> Comment</div>
+            <div style="flex:1; text-align:center; padding:10px; cursor:pointer;"><i class="fa-solid fa-share"></i> Share</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div style="padding: 12px 16px; display: flex; align-items: center; gap: 10px;">
+            <img src="posts/post-5-pfp.jpg" style="width: 40px; height: 40px; border-radius: 50%;">
+            <div style="flex: 1;">
+                <div style="font-weight: 600;">Apex Sports · <span style="color: #0866ff; cursor: pointer;">Follow</span></div>
+                <div style="font-size: 12px; color: #65676b;">11h · <i class="fa-solid fa-earth-americas"></i></div>
+            </div>
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+        <div style="padding: 0 16px 12px;">How many runs will Saim Ayub score against Australia?</div>
+        <img src="posts/post-5.jpg" style="width: 100%; display: block;">
+        <div style="padding: 10px 16px; display: flex; justify-content: space-between; border-bottom: 1px solid #e4e6eb; margin: 0 16px;">
+            <div>👍 ❤️ 1.6K</div>
+            <div style="color: #65676b; font-size: 14px;">591 comments · 7 shares</div>
+        </div>
+        <div style="display:flex; padding:4px;">
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-regular fa-thumbs-up"></i> Like</div>
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-regular fa-comment"></i> Comment</div>
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-solid fa-share"></i> Share</div>
+        </div>
+    </div>
+
+    <div class="card" style="border: 1px solid #ced0d4;">
+        <div style="padding: 12px 16px; display: flex; align-items: center; gap: 10px;">
+            <img src="posts/post-6.-pfpjpg.jpg" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+            <div style="flex: 1;">
+                <div style="font-weight: 600;">The Times of Karachi · <span style="color: #0866ff; cursor: pointer;">Follow</span></div>
+                <div style="font-size: 12px; color: #65676b;">29 January at 16:02 · <i class="fa-solid fa-earth-americas"></i></div>
+            </div>
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+        <div style="padding: 0 16px 12px; font-size: 15px;">Pakistan has issued a nationwide health alert amid growing concerns over the possible spread of the Nipah virus...</div>
+        <img src="posts/post-6.jpg" style="width: 100%; display: block;">
+        <div style="padding: 10px 0; margin: 0 16px; display: flex; justify-content: space-between; border-bottom: 1px solid #e4e6eb;">
+            <div>👍 😢 430</div>
+            <div style="color: #65676b; font-size: 14px;">63 comments · 209 shares</div>
+        </div>
+        <div style="display:flex; padding:4px;">
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-regular fa-thumbs-up"></i> Like</div>
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-regular fa-comment"></i> Comment</div>
+            <div style="flex: 1; text-align: center; padding: 10px; cursor: pointer;"><i class="fa-solid fa-share"></i> Share</div>
+        </div>
+    </div>
 </main>
+
+<aside class="sidebar-left sidebar-right">
+    <p style="padding:8px 12px;color:var(--text-sub);font-weight:600;">Group chats</p>
+    <div class="menu-item">
+        <div class="circle-icon-sm"><i class="fa-solid fa-plus"></i></div>
+        <span>Create group chat</span>
+    </div>
+</aside>
+
+</div>
 
 </body>
 </html>

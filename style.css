@@ -1,376 +1,461 @@
-/* GLOBAL RESET */
+:root {
+    --bg-body: #f0f2f5;
+    --bg-white: #ffffff;
+    --fb-blue: #0866ff;
+    --text-main: #050505;
+    --text-sub: #65676b;
+    --nav-height: 56px;
+}
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Roboto", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
 }
 
-html, body {
-  width: 100%;
-  min-height: 100%;
-  background-color: #f0f2f5;
-  color: #050505;
+body {
+    background-color: var(--bg-body);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
-/* HEADER */
-.fb-header {
-  height: 45px;
-  width: 100%;
-  background: #fff;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 12px;
-  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 100;
+/* HEADER - FIXED GRID FOR RESPONSIVENESS */
+header {
+    background: var(--bg-white);
+    height: var(--nav-height);
+    display: grid;
+    /* Changed to minmax so sidebars don't push content off-screen */
+    grid-template-columns: minmax(200px, 320px) 1fr minmax(200px, 320px);
+    align-items: center;
+    padding: 0 16px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    z-index: 1000;
 }
 
-/* LEFT */
-.left {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
-.logo {
-  width: 35px;
-  height: 35px;
+.search-container {
+    background: #f0f2f5;
+    border-radius: 50px;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    width: 240px;
 }
 
-.search-box {
-  display: flex;
-  align-items: center;
-  background: #f0f2f5;
-  padding: 8px 12px;
-  border-radius: 50px;
-  transition: background 0.25s ease;
+.search-container input {
+    background: transparent;
+    border: none;
+    outline: none;
+    margin-left: 8px;
+    width: 100%;
 }
 
-.search-box:hover {
-  background: #e4e6eb;
+.header-center {
+    display: flex;
+    justify-content: center;
+    height: 100%;
 }
 
-.search-box input {
-  border: none;
-  outline: none;
-  background: transparent;
-  margin-left: 8px;
+.nav-tab {
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: var(--text-sub);
+    border-bottom: 3px solid transparent;
+    font-size: 20px;
 }
 
-.search-box input:focus {
-  outline: 2px solid #1877f2;
-  outline-offset: 2px;
+.nav-tab.active {
+    color: var(--fb-blue);
+    border-bottom-color: var(--fb-blue);
 }
 
-/* MIDDLE */
-.middle {
-  display: flex;
-  gap: 60px;
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
 }
 
-.middle i {
-  font-size: 20px;
-  color: #65676b;
-  cursor: pointer;
-  padding: 10px 18px;
-  border-radius: 8px;
-  position: relative;
-  transition: transform 0.2s ease, background 0.25s ease;
-}
-
-.middle i:hover {
-  background: #f0f2f5;
-}
-
-.middle i::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  width: 0%;
-  height: 3px;
-  background: #1877f2;
-  transition: width 0.25s ease;
-}
-
-/* First icon active */
-.middle i:first-child {
-  color: #1877f2;
-}
-
-.middle i:first-child::after {
-  width: 100%;
-}
-
-.middle i:active {
-  transform: scale(0.95);
-}
-
-/* RIGHT */
-.right {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.right i {
-  background: #e4e6eb;
-  padding: 10px;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: transform 0.2s ease, background 0.25s ease;
-}
-
-.right i:hover {
-  background: #d8dadf;
-  transform: scale(1.05);
-}
-
-.right i:active {
-  transform: scale(0.95);
-}
-
-.find-btn {
-  background: #e4e6eb;
-  border: none;
-  padding: 8px 12px;
-  border-radius: 20px;
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-
-.find-btn:hover {
-  background: #d8dadf;
-}
-
-.find-btn:focus {
-  outline: 2px solid #1877f2;
-  outline-offset: 2px;
-}
-
-.profile {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: box-shadow 0.25s ease;
-}
-
-.profile:hover {
-  box-shadow: 0 0 0 3px #e4e6eb;
-}
-
-/* RESPONSIVE HEADER */
-@media (max-width: 768px) {
-  .search-box input {
-    display: none;
-  }
-
-  .find-btn {
-    display: none;
-  }
-
-  .middle {
-    gap: 20px;
-  }
+.btn-round {
+    width: 40px;
+    height: 40px;
+    background: #e4e6eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
 }
 
 /* MAIN LAYOUT */
-main {
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  width: 1400px;
-  margin-top: 45px; /* header height */
+.wrapper {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
 }
 
-/* LEFT CONTAINER */
-.left-container {
-  width: 300px;        /* keep previous width */
-  height: 100vh;
-  position: fixed;
-  left: 0;
-  padding: 12px;       /* slightly reduced padding */
-  overflow-y: hidden;  /* prevent scrolling */
-}
-
-/* Icons and text */
-.icon-flex {
-  display: flex;
-  align-items: center;
-  gap: 10px;           /* reduced gap between icon and text */
-  padding: 4px 8px;    /* smaller padding */
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-.icon-flex:hover {
-  background-color: #e4e6e9;
-}
-
-.icon {
-  width: 32px;         /* smaller icon */
-  height: 32px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.text {
-  font-size: 14px;     /* smaller text */
-  font-weight: 400;
-}
-
-.copyright-div {
-  margin-top: 12px;
-  border-top: 1px solid #ccc;
-  padding-top: 6px;
-}
-
-.text-2 {
-  font-size: 16px;
-  font-weight: 500;
-  color: #65676b;
-}
-
-
-/* MIDDLE CONTAINER */
-.middle-container {
-  width: 800px;
-  min-height: 100vh;
-  padding: 16px;
-}
-
-.story-flex {
-  display: flex;
-  gap: 24px;
-  margin-bottom: 24px;
-}
-
-.story {
-  width: 140px;
-  height: 250px;
-  border-radius: 10px;
-  background-image: url("https://i.pinimg.com/originals/98/74/10/987410d0071e28f671628e50ef7340a7.jpg");
-  background-position: center;
-  background-size: cover;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  color: #fff;
-  padding: 6px;
-  box-shadow: rgba(0,0,0,0.12) 0px 1px 3px, rgba(0,0,0,0.24) 0px 1px 2px;
-}
-
-.story-text {
-  margin: 6px;
-}
-
-.post-box {
-  padding: 16px;
-  border-radius: 10px;
-  background-color: #fff;
-  box-shadow: rgba(0,0,0,0.12) 0px 1px 3px, rgba(0,0,0,0.24) 0px 1px 2px;
-  margin-top: 24px;
-}
-
-.post-icon-flex {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.input-text {
-  width: 100%;
-  padding: 12px 16px;
-  border-radius: 50px;
-  border: none;
-  background-color: #f0f2f5;
-  font-size: 16px;
-}
-
-.input-text:focus {
-  outline: none;
-}
-
-.bottom-container {
-  display: flex;
-  justify-content: center;
-  gap: 24px;
-  border-top: 2px solid #f0f2f5;
-  margin-top: 16px;
-  padding-top: 16px;
-}
-
-.icon-flex2 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  padding: 10px 12px;
-  border-radius: 10px;
-  cursor: pointer;
-}
-
-.icon-flex2:hover {
-  background-color: #f0f2f5;
-}
-
-.icon2 {
-  width: 24px;
-  height: 24px;
-  object-fit: cover;
-}
-
-.text2 {
-  margin: 0px;
-}
-
-/* RIGHT CONTAINER */
-.right-container {
-  width: 300px;
-  height: 100vh;
-  position: fixed;
-  right: 0;
-  padding: 16px;
-  overflow-y: auto;
-}
-
-.text-flex {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 16px;
-}
-
-/* RESPONSIVE MAIN LAYOUT */
-@media (max-width: 1200px) {
-  main {
-    width: 100%;
-    padding: 0 12px;
-    gap: 12px;
-  }
-  .middle-container {
-    width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  main {
+/* LEFT SIDEBAR */
+.sidebar-left {
+    width: 300px; /* Slightly narrower to match FB proportions */
+    padding: 8px 0; /* Padding only top/bottom so margin-float works */
+    flex-shrink: 0;
+    display: flex;
     flex-direction: column;
-    margin-top: 55px;
-  }
-  .left-container,
-  .right-container {
+    overflow: hidden; 
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    /* This creates the 'floating' effect seen in your screenshot */
+    margin: 0 8px; 
+    padding: 0 8px;
+    height: 44px; /* Facebook's standard row height */
+    border-radius: 8px;
+    cursor: pointer;
+    gap: 12px;
+    transition: background 0.2s;
+}
+.menu-item img, 
+.menu-item .circle-icon-sm {
+    width: 36px; /* Larger icons as seen in the FB UI */
+    height: 36px;
+    flex-shrink: 0;
+}
+.menu-item:hover {
+    background: #e4e6eb;
+}
+
+.menu-item img {
+    width: 28px;  /* Reduced from 30px */
+    height: 28px;
+}
+
+.menu-item .profile-img {
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+.menu-item span {
+    font-size: 15px; /* Matches the weight in image_33cd3c.png */
+    font-weight: 500;
+    color: #050505;
+}
+.circle-icon-sm {
+    width: 30px;
+    height: 30px;
+    background: #e4e6eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+/* FEED - CENTERED AND ALIGNED */
+.feed {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* THIS FIXES THE WIDGET ALIGNMENT */
+}
+
+.feed::-webkit-scrollbar {
+    width: 0px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 590px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Reels Section */
+.reels-card {
+    padding: 12px;
+}
+
+.reels-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 4px 12px;
+    font-weight: 600;
+}
+
+.reels-container {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.reels-container::-webkit-scrollbar {
+    display: none;
+}
+
+.reel {
     position: relative;
+    width: 150px;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: pointer;
+    background: #000;
+}
+
+.reel img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reel-menu {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    color: white;
+    font-size: 14px;
+}
+
+.reel-title {
+    position: absolute;
+    bottom: 8px;
+    left: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.7);
+}
+
+.reel-arrow {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.nav-tab svg.nav-icon {
+    width: 24px;    /* adjust size to match FA icons */
+    height: 24px;
+    display: block; /* ensures no extra spacing */
+}
+:root {
+    --primary-icon: #1c1e21;
   }
-  .middle-container {
+
+  .avatar-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+  }
+
+  .avatar {
     width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: block;
+    object-fit: cover;
   }
+
+  /* Red notification dot at the top right */
+  .red-dot {
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    width: 12px;
+    height: 12px;
+    background-color: #fa3e3e;
+    border-radius: 50%;
+    border: 2px solid white;
+    z-index: 2;
+  }
+
+  /* White circular container for the arrow at the bottom right */
+  .arrow-container {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    width: 16px;
+    height: 16px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+  }
+
+  .down-arrow {
+    width: 10px;
+    height: 10px;
+    color: var(--primary-icon);
+  }
+.mobile-search-btn {
+    display: none; /* Hidden on desktop */
+    width: 40px;
+    height: 40px;
+    background: #f0f2f5;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.sidebar-footer {
+    padding: 16px 12px;
+    font-size: 13px;
+    color: #65676b;
+    line-height: 1.6;
+}
+
+.sidebar-footer a {
+    text-decoration: none;
+    color: #65676b;
+    cursor: pointer;
+}
+
+.sidebar-footer a:hover {
+    text-decoration: underline;
+}
+.find-friends-btn {
+    background: #e4e6eb;
+    padding: 8px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 15px;
+    margin-right: 4px;
+    display: flex;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.find-friends-btn:hover {
+    background: #d8dadf;
+}
+/* Apply prototype hover/active effects to Right-side Icons */
+.right i {
+    background: #e4e6eb;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    /* From your prototype: smooth transition for transform and background */
+    transition: transform 0.2s ease, background 0.25s ease; 
+}
+
+.right i:hover {
+    background: #d8dadf; /* Darker grey on hover */
+    transform: scale(1.05); /* Slight grow on hover */
+}
+
+.right i:active {
+    transform: scale(0.95); /* The "click" effect from your prototype */
+}
+
+/* Apply to the Find Friends button */
+.find-btn {
+    background: #e4e6eb;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.find-btn:hover {
+    background: #d8dadf;
+}
+
+.find-btn:active {
+    transform: scale(0.96); /* Matches the clicky feel of the icons */
+}
+.middle i {
+    font-size: 20px;
+    color: #65676b;
+    cursor: pointer;
+    padding: 10px 18px;
+    border-radius: 8px;
+    position: relative;
+    transition: background 0.25s ease;
+}
+
+.middle i:hover {
+    background: #f0f2f5;
+}
+
+/* The blue line effect from your prototype code */
+.middle i.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #1877f2;
+}
+
+.middle i.active {
+    color: #1877f2; /* Blue color for active tab */
+}
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1260px) {
+    .sidebar-right {
+        display: none;
+    }
+    .search-container {
+        display: none !important; /* This hides the long bar */
+    }
+    .mobile-search-btn {
+        display: flex; /* This shows the circular icon */
+    }
+    header {
+        /* Change from 320px to auto so the logo and icon sit close together */
+        grid-template-columns: auto 1fr auto; 
+    }
+}
+@media (max-width: 1100px) {
+    .find-friends-btn {
+        display: none !important;
+    }
+}
+@media (max-width: 900px) {
+    .sidebar-left {
+        display: none;
+    }
+    .header-center {
+        display: none;
+    }
+    header {
+        grid-template-columns: 1fr 1fr;
+    }
 }
